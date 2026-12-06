@@ -1,17 +1,24 @@
-# Ambiente Virtual
+# Ambiente virtual Python
 venv/
 env/
 .venv/
 
-# Arquivos Python compilados
+# Variáveis de ambiente locais (senhas e chaves)
+.env
+
+# Cache e arquivos compilados do Python
 __pycache__/
 *.py[cod]
 *$py.class
 
-# Variáveis de ambiente locais (segurança)
-.env
+# Banco SQLite local (caso exista algum arquivo residual)
+*.sqlite3
+db.sqlite3
 
-# IDEs e Sistema
+# Configurações de editores/IDEs (VS Code, PyCharm)
 .vscode/
 .idea/
+
+# Arquivos temporários do sistema operacional
 .DS_Store
+Thumbs.db
