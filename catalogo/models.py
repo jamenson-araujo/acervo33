@@ -21,7 +21,7 @@ class Album(models.Model):
     ano_lancamento = models.IntegerField(blank=True, null=True, verbose_name="Ano de Lançamento")
     artista = models.ForeignKey(
         Artista,
-        on_delete=models.CASCADE,
+        on_delete=models.RESTRICT,
         db_column='artista_id',
         related_name='albuns',
         verbose_name="Artista"

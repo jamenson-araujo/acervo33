@@ -19,7 +19,7 @@ CREATE TABLE IF NOT EXISTS albuns (
     artista_id INT NOT NULL,
     CONSTRAINT fk_album_artista
         FOREIGN KEY (artista_id) REFERENCES artistas(id)
-        ON DELETE CASCADE
+        ON DELETE RESTRICT
 ) ENGINE=InnoDB;
 
 -- 3. Tabela de Músicas (Faixas)

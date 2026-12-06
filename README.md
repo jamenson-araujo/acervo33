@@ -25,7 +25,7 @@ acervo33/
 │   ├── admin.py               # Configuração da interface administrativa (CRUD e Inlines)
 │   ├── apps.py                # Configuração do app catálogo
 │   ├── models.py              # Mapeamento ORM das entidades (Artista, Album, Musica, MidiaFisica)
-│   ├── tests.py               # Testes automatizados
+│   ├── tests.py               # Estrutura padrão de testes do app
 │   └── views.py               # Controladores de visualização
 ├── database/                  # Scripts SQL de estruturação do banco
 │   └── schema.sql             # DDL para criação das tabelas no MySQL 8.0
@@ -137,7 +137,7 @@ classDiagram
 
 1. **Clone o repositório:**
    ```bash
-   git clone [https://github.com/seu-usuario/acervo33.git](https://github.com/seu-usuario/acervo33.git)
+   git clone [https://github.com/jamenson-araujo/acervo33.git](https://github.com/seu-usuario/acervo33.git)
    cd acervo33
    ```
 
