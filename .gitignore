@@ -1,0 +1,17 @@
+# Ambiente Virtual
+venv/
+env/
+.venv/
+
+# Arquivos Python compilados
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Variáveis de ambiente locais (segurança)
+.env
+
+# IDEs e Sistema
+.vscode/
+.idea/
+.DS_Store
